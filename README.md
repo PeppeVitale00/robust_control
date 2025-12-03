@@ -38,7 +38,7 @@ All the necessary part in listed above:
 - **ESP32 Dual-core processor**
 - **DC-DC Converter:**
   - Working range: 3/40 V 
-  - Output 1,5/  - 35V
+  - Output 1,5/35V
   - Adjustment Potentiometer
 - **AS5600** use a contectless magnetic sensor to detect angula position of a rotatating magnet. 
 The magnet is polarized along half of the circular perimeter.
